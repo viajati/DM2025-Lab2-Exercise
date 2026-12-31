@@ -1,21 +1,34 @@
-# [DM2025] Lab 2 – Introduction
+# Data Mining and Applied NLP
 
-Hi everyone,
+Coursework for ISA5810 Data Mining, National Tsing Hua University (2025).
 
-Our Lab 2 officially accepts submissions starting on **October 20th (Monday)** so please be sure to start working on the exercises with time.
+#### Overview
 
-The Lab tutorial video will be launched on [YouTube Channel](https://www.youtube.com/@NTHU_ISA5810_DataMining) before **October 20th**.
+Notebook-based exercises in natural language processing, machine learning and generative AI. Course-provided notebooks are retained alongside homework and experimental outputs.
 
-We strongly recommend setting up the environment on your personal laptop before the lab session so that you can follow along smoothly.
+#### Repository guide
 
-The documents inside the directory `instructions/` in this repository provide detailed instructions for setting up the environment required for the lab:
+- `DM2025-Lab2-Homework.ipynb`: homework
+- `DM2025-Lab2-Master-Phase_*.ipynb`: course reference notebooks
+- `DM2025-Lab2-Optional-Ollama.ipynb`: optional local model exercise
+- `data/`, `GoogleNews/`: data and model-related resources
+- `instructions/`: original environment and model setup guides
+- `results/`, `segmentation_outputs/`: experiment outputs
+- `config/`: experiment configuration
 
-1. General environment setup needed to start Phase 1: `instructions/environment_setup.pdf`
-2. Additional setup to start Phase 2: `instructions/gemini_setup.pdf`
-3. Optional setup to run the Ollama Notebook (Not graded): `instructions/ollama_setup.pdf`
+#### Setup
 
-To know in detail what we expect from you to submit for the Lab 2 Assignment please check: `DM2025-Lab2-Homework.ipynb`
+Install uv and use the Python 3.11.0 version specified by the project.
 
----
+```bash
+uv sync
+uv run jupyter lab
+```
 
+Read [environment setup](instructions/environment_setup.pdf) before running Phase 1 and [Gemini setup](instructions/gemini_setup.pdf) before Phase 2. For optional local models see [Ollama setup](instructions/ollama_setup.pdf).
 
+Never commit API keys. Additional model downloads and local resources may be required. Setup has not been runtime-tested.
+
+#### Course attribution
+
+Original course materials are provided by the NTHU ISA5810 teaching team. See the repository license and [course tutorial channel](https://www.youtube.com/@NTHU_ISA5810_DataMining).

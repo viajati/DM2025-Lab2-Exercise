@@ -5,3 +5,13 @@ config/.env
 *.bin
 *.gz
 
+
+
+# Local environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+/DM2025-Lab2-Exercise/
